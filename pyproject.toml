@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "interaction-dataset"
+version = "0.1.0"
+description = "Pipeline to build atom-atom contact and typed interaction datasets from structural complexes."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scipy",
+  "pyarrow",
+  "gemmi",
+  "biopython",
+  "tqdm",
+  "pyyaml",
+  "rich",
+  "typer",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

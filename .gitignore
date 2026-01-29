@@ -1,0 +1,22 @@
+# This file includes a list of files and folders that git should ignore.
+# These files wo't be pushed to Github. This keeps the repo clean and prevents accidental credential links.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+
+# outputs
+data/processed/
+logs/
+
+# build artifacts
+build/
+dist/
+*.egg-info/
+
+# OS/editor
+.vscode/
